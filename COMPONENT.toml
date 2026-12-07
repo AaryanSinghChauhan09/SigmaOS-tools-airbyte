@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-airbyte"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS Tools Airbyte - ELT data pipeline connector engine"
 upstream = []
