@@ -1,9 +1,12 @@
 #![forbid(unsafe_code)]
 #![allow(non_snake_case)]
 //! Airbyte ELT Connector Engine for SigmaOS
+pub mod io;
+
 use std::collections::HashMap;
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
+#[serde(rename_all = "lowercase")]
 pub enum FieldType {
     String,
     Integer,
@@ -11,14 +14,14 @@ pub enum FieldType {
     Boolean,
 }
 
-#[derive(Debug, Clone)]
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
 pub struct SchemaField {
     pub name: String,
     pub field_type: FieldType,
     pub required: bool,
 }
 
-#[derive(Debug, Clone)]
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
 pub struct AirbyteConnector {
     pub stream_name: String,
     pub schema: Vec<SchemaField>,
@@ -61,7 +64,11 @@ impl AirbyteConnector {
             let mut transformed_values = HashMap::new();
 
             for field in &self.schema {
-                if let Some(val) = record.values.get(&field.name) {
+                if let Some(val) = record
+                    .values
+                    .get(&field.name)
+                    .filter(|v| !v.trim().is_empty())
+                {
                     let coerced_valid = match field.field_type {
                         FieldType::String => true,
                         FieldType::Integer => val.trim().parse::<i64>().is_ok(),
