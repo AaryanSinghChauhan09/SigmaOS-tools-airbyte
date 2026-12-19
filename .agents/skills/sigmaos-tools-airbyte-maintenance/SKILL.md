@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-airbyte-maintenance
-description: Maintain SigmaOS-tools-airbyte (system): SigmaOS Tools Airbyte - ELT data pipeline connector engine
+description: "Maintain SigmaOS-tools-airbyte (system): SigmaOS Tools Airbyte - ELT data pipeline connector engine"
 ---
 
 # SigmaOS-tools-airbyte Maintenance & Parity Skill
