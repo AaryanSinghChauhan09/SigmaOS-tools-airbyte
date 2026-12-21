@@ -7,7 +7,7 @@ description = "SigmaOS Tools Airbyte - ELT data pipeline connector engine"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-airbyte"]
 depends_on = []
 
 [maturity]
