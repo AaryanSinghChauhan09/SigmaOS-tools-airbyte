@@ -2,7 +2,7 @@
 name = "SigmaOS-tools-airbyte"
 version = "0.1.0"
 edition = "2021"
-description = "Airbyte ELT pipeline connector engine"
+description = "SigmaOS Tools Airbyte - ELT data pipeline connector engine"
 license = "GPL-3.0-or-later"
 
 [dependencies]
