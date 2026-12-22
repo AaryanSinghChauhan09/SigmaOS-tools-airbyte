@@ -4,7 +4,7 @@ SigmaOS Tools Airbyte - ELT data pipeline connector engine
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-airbyte`
 - **Maturity:** Implemented
 - **Language:** rust
 
