@@ -1,6 +1,6 @@
 # SigmaOS-tools-airbyte
 
-- **Description:** SigmaOS Tools Airbyte - ELT data pipeline connector engine
+- **Description:** ELT data pipeline connector engine
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~531 non-empty LOC
 - **Tests:** `tests/` present

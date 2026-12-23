@@ -1,6 +1,6 @@
 # SigmaOS-tools-airbyte Component Wiki
 
-SigmaOS Tools Airbyte - ELT data pipeline connector engine
+ELT data pipeline connector engine
 
 ## Component contract
 

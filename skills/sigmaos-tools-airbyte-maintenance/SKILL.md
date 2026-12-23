@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tools-airbyte` code, tests, manifests
 |-------|-------|
 | **Name** | `SigmaOS-tools-airbyte` |
 | **Kebab** | `tools-airbyte` |
-| **Description** | SigmaOS Tools Airbyte - ELT data pipeline connector engine |
+| **Description** | ELT data pipeline connector engine |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

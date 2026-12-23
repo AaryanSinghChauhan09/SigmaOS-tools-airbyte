@@ -1,10 +1,10 @@
 # SigmaOS-tools-airbyte
 
-SigmaOS Tools Airbyte - ELT data pipeline connector engine
+ELT data pipeline connector engine
 
 ## Overview
 
-`SigmaOS-tools-airbyte` — SigmaOS Tools Airbyte - ELT data pipeline connector engine. It follows the fleet-wide
+`SigmaOS-tools-airbyte` — ELT data pipeline connector engine. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

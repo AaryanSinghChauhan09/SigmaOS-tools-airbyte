@@ -3,7 +3,7 @@ name = "SigmaOS-tools-airbyte"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS Tools Airbyte - ELT data pipeline connector engine"
+description = "ELT data pipeline connector engine"
 license = "GPL-3.0-or-later"
 upstream = []
 
